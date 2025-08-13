@@ -1,0 +1,34 @@
+[
+  {
+    "username": "dev1",
+    "password": "Dev@123"
+  },
+  {
+    "username": "rahul2",
+    "password": "Rahul@123"
+  },
+  {
+    "username": "ajay3",
+    "password": "Ajay@123"
+  },
+  {
+    "username": "sumit4",
+    "password": "Sumit@123"
+  },
+  {
+    "username": "mukesh5",
+    "password": "Mukesh@123"
+  },
+  {
+    "username": "aman6",
+    "password": "Aman@123"
+  },
+  {
+    "username": "durgesh7",
+    "password": "Durgesh@123"
+  },
+  {
+    "username": "kunal8",
+    "password": "Kunal@123"
+  }
+]
